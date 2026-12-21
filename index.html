@@ -22,6 +22,8 @@
     property="og:description"
     content="Portfolio of Omar Elbelkasy (عمر محمد عبداللطيف البلقاسي) — Backend (.NET / FastAPI) & Mobile (Flutter / React Native) Developer."
   />
+  <meta property="og:image" content="https://omrmoh.github.io/assets/profile.jpg" />
+  <link rel="icon" type="image/png" href="assets/logo.png" />
 
   <!-- Structured Data for Google Search (English & Arabic names) -->
   <script type="application/ld+json">
@@ -36,6 +38,7 @@
         "عمر البلقاسي"
       ],
       "jobTitle": "Software Engineer",
+      "image": "https://omrmoh.github.io/assets/profile.jpg",
       "email": "mailto:omarmohamadelbelkasy@gmail.com",
       "sameAs": [
         "https://github.com/Omrmoh",
@@ -85,8 +88,14 @@
   <!-- 1. Sticky Top Navbar -->
   <header class="sticky top-0 z-50 border-b border-white/[0.08] bg-obsidian/75 backdrop-blur-xl">
     <nav class="mx-auto flex h-14 max-w-5xl items-center justify-between px-5 sm:px-6" aria-label="Primary Navigation">
-      <a href="#top" class="flex items-center gap-2 text-sm font-semibold tracking-tight text-white">
-        <span class="font-mono text-electric">&lt;/&gt;</span>
+      <a href="#top" class="flex items-center gap-2.5 text-sm font-semibold tracking-tight text-white">
+        <img
+          src="assets/logo.png"
+          alt="Omar M.Elbelkasy Logo"
+          class="h-7 w-7 rounded-lg object-cover ring-1 ring-white/15"
+          onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+        />
+        <span class="hidden font-mono text-electric">&lt;/&gt;</span>
         <span>Omar M.Elbelkasy</span>
       </a>
 
@@ -138,79 +147,100 @@
 
   <main id="top" class="mx-auto max-w-5xl px-5 sm:px-6">
     <!-- 2. Hero Section -->
-    <section class="pb-20 pt-20 sm:pb-28 sm:pt-28">
-      <div class="max-w-3xl">
-        <div class="mb-6 inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-3 py-1 text-xs text-zinc-300">
-          <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
-          <span>CS Undergraduate &middot; Egypt &middot; Open to Internships &amp; Junior Roles</span>
+    <section class="pb-20 pt-16 sm:pb-28 sm:pt-24">
+      <div class="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-12">
+        <div class="lg:col-span-8">
+          <div class="mb-6 inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-3 py-1 text-xs text-zinc-300">
+            <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+            <span>CS Undergraduate &middot; Egypt &middot; Open to Internships &amp; Junior Roles</span>
+          </div>
+
+          <h1 class="text-4xl font-semibold tracking-tight text-white sm:text-6xl sm:leading-[1.08]">
+            Omar Mohamed Elbelkasy.
+            <span class="mt-2 block bg-gradient-to-b from-zinc-200 to-zinc-500 bg-clip-text text-2xl font-medium text-transparent sm:text-4xl">
+              Software Engineer building reliable backends &amp; mobile apps.
+            </span>
+          </h1>
+
+          <p class="mt-6 max-w-2xl text-base leading-relaxed text-zinc-400 sm:text-lg">
+            I design clean, scalable APIs with <span class="text-zinc-200">ASP.NET Core</span> and <span class="text-zinc-200">FastAPI</span>, and craft cross-platform mobile experiences using <span class="text-zinc-200">Flutter</span> and <span class="text-zinc-200">React Native</span>.
+          </p>
+
+          <div class="mt-8 flex flex-wrap items-center gap-3">
+            <button
+              type="button"
+              id="copy-email-btn"
+              class="group inline-flex items-center gap-2.5 rounded-full bg-electric px-5 py-2.5 text-sm font-medium text-white shadow-[0_0_24px_rgba(41,151,255,0.3)] transition hover:bg-[#3aa0ff]"
+            >
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+              </svg>
+              <span id="copy-email-label">omarmohamadelbelkasy@gmail.com</span>
+            </button>
+
+            <a
+              href="https://github.com/Omrmoh"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHub"
+              title="GitHub"
+              class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/10 bg-white/[0.03] text-zinc-300 transition hover:border-white/25 hover:bg-white/[0.07] hover:text-white"
+            >
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.69-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11.03 11.03 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z" />
+              </svg>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/omarmelbelkasy"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn"
+              title="LinkedIn"
+              class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/10 bg-white/[0.03] text-zinc-300 transition hover:border-white/25 hover:bg-white/[0.07] hover:text-white"
+            >
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+              </svg>
+            </a>
+
+            <a
+              href="https://linktr.ee/omarelbelkasy"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Linktree"
+              title="Linktree"
+              class="inline-flex h-10 items-center gap-1.5 rounded-full border border-white/10 bg-white/[0.03] px-3.5 text-xs font-medium text-zinc-300 transition hover:border-white/25 hover:bg-white/[0.07] hover:text-white"
+            >
+              <span>Linktree</span>
+              <span aria-hidden="true">&nearr;</span>
+            </a>
+          </div>
+
+          <p id="copy-toast" class="mt-3 h-5 font-mono text-xs text-emerald-400 opacity-0 transition-opacity" role="status" aria-live="polite">
+            Copied email to clipboard.
+          </p>
         </div>
 
-        <h1 class="text-4xl font-semibold tracking-tight text-white sm:text-6xl sm:leading-[1.08]">
-          Omar Mohamed Elbelkasy.
-          <span class="mt-2 block bg-gradient-to-b from-zinc-200 to-zinc-500 bg-clip-text text-2xl font-medium text-transparent sm:text-4xl">
-            Software Engineer building reliable backends &amp; mobile apps.
-          </span>
-        </h1>
-
-        <p class="mt-6 max-w-2xl text-base leading-relaxed text-zinc-400 sm:text-lg">
-          I design clean, scalable APIs with <span class="text-zinc-200">ASP.NET Core</span> and <span class="text-zinc-200">FastAPI</span>, and craft cross-platform mobile experiences using <span class="text-zinc-200">Flutter</span> and <span class="text-zinc-200">React Native</span>.
-        </p>
-
-        <div class="mt-8 flex flex-wrap items-center gap-3">
-          <button
-            type="button"
-            id="copy-email-btn"
-            class="group inline-flex items-center gap-2.5 rounded-full bg-electric px-5 py-2.5 text-sm font-medium text-white shadow-[0_0_24px_rgba(41,151,255,0.3)] transition hover:bg-[#3aa0ff]"
-          >
-            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
-              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
-            </svg>
-            <span id="copy-email-label">omarmohamadelbelkasy@gmail.com</span>
-          </button>
-
-          <a
-            href="https://github.com/Omrmoh"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="GitHub"
-            title="GitHub"
-            class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/10 bg-white/[0.03] text-zinc-300 transition hover:border-white/25 hover:bg-white/[0.07] hover:text-white"
-          >
-            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.69-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11.03 11.03 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z" />
-            </svg>
-          </a>
-
-          <a
-            href="https://www.linkedin.com/in/omarmelbelkasy"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="LinkedIn"
-            title="LinkedIn"
-            class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/10 bg-white/[0.03] text-zinc-300 transition hover:border-white/25 hover:bg-white/[0.07] hover:text-white"
-          >
-            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
-            </svg>
-          </a>
-
-          <a
-            href="https://linktr.ee/omarelbelkasy"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Linktree"
-            title="Linktree"
-            class="inline-flex h-10 items-center gap-1.5 rounded-full border border-white/10 bg-white/[0.03] px-3.5 text-xs font-medium text-zinc-300 transition hover:border-white/25 hover:bg-white/[0.07] hover:text-white"
-          >
-            <span>Linktree</span>
-            <span aria-hidden="true">&nearr;</span>
-          </a>
+        <!-- Personal Portrait (Apple-style squircle frame) -->
+        <div class="order-first flex justify-start lg:order-last lg:col-span-4 lg:justify-end">
+          <div class="relative">
+            <div class="pointer-events-none absolute -inset-3 rounded-[2rem] bg-electric/15 blur-2xl" aria-hidden="true"></div>
+            <div class="relative h-36 w-36 overflow-hidden rounded-3xl border border-white/15 bg-surface shadow-2xl sm:h-48 sm:w-48 lg:h-64 lg:w-64">
+              <img
+                src="assets/profile.jpg"
+                alt="Omar Mohamed Elbelkasy"
+                loading="eager"
+                class="h-full w-full object-cover object-top"
+                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+              />
+              <div class="hidden h-full w-full items-center justify-center bg-surface font-mono text-2xl font-semibold text-zinc-400" style="display: none;">
+                OE
+              </div>
+            </div>
+          </div>
         </div>
-
-        <p id="copy-toast" class="mt-3 h-5 font-mono text-xs text-emerald-400 opacity-0 transition-opacity" role="status" aria-live="polite">
-          Copied email to clipboard.
-        </p>
       </div>
     </section>
 
